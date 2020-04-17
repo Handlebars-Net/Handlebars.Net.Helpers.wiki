@@ -2,21 +2,27 @@
 These helpers provide some ability to do string manipulation.
 
 * [Append](#append)
+* Camelcase
+* Capitalize
 * [Ellipsis](#ellipsis)
+* IsString
 * [Join](#join)
 * [Lowercase](#lowercase)
-* [Occurrences](#occurrences)
-* [PadLeft](#padleft)
-* [PadRight](#padright)
+* [Occurrences](#occurrences) `TODO`
+* PascalCase
+* [PadLeft](#padleft) `TODO`
+* [PadRight](#padright) `TODO`
 * [Prepend](#prepend)
 * [Replace](#replace)
 * [Reverse](#reverse)
-* [Titlecase](#titlecase)
+* Split
+* StartsWith
+* [Titlecase](#titlecase) `TODO`
 * [Trim](#trim)
 * [TrimLeft](#trimleft)
 * [TrimRight](#trimright)
-* [Truncate](#truncate)
-* [TruncateWords](#truncatewords)
+* [Truncate](#truncate) `TODO`
+* [TruncateWords](#truncatewords) `TODO`
 * [Uppercase](#uppercase)
 ---
 ## Append
