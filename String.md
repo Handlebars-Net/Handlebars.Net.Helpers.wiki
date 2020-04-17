@@ -21,7 +21,7 @@ These helpers provide some ability to do string manipulation.
 * [Trim](#trim)
 * [TrimLeft](#trimleft)
 * [TrimRight](#trimright)
-* [Truncate](#truncate) `TODO`
+* [Truncate](#truncate)
 * [TruncateWords](#truncatewords) `TODO`
 * [Uppercase](#uppercase)
 ---
@@ -524,14 +524,13 @@ SOMETHING
 ## Truncate
 |||
 |-|-|
-|**Summary**|Truncate a long string and append a suffix(if set)|
+|**Summary**|Truncate a long string|
 |**Returns**|Truncated string|
 |**Remarks**||
 |||
 |**Parameters**||
-|_str_|String to trucate|
-|_limit_|Max number of characters in final string(excluding suffix)|
-|_suffix_|Suffix to append if string gets trucated|
+|_str_|String to truncate|
+|_limit_|Max number of characters in final string|
 
 ### Example
 **Context**
@@ -544,17 +543,13 @@ SOMETHING
 ``` handlebars
 <strong>result:</strong>
 {{Truncate value 10}}
-{{Truncate value 10 "..."}}
 {{Truncate "something" 5}}
-{{Truncate "something" 5 "test"}}
 ```
 **Returns**
 ``` html
 <strong>result:</strong>
 Lorem ipsu
-Lorem ipsu...
 somet
-somettest
 ```
 
 ---
