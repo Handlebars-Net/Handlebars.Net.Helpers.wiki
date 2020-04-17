@@ -1,8 +1,9 @@
 # Pages
 * [[Home]]
+* [[Usage]]
 * Helpers
-  * [[ConstantHelpers]]
-  * [[EnumerableHelpers]]
-  * [[MathHelpers]]
-  * [[RegexHelpers]]
-  * [[StringHelpers]]
+  * [[Constant]]
+  * [[Enumerable]]
+  * [[Math]]
+  * [[Regex]]
+  * [[String]]
