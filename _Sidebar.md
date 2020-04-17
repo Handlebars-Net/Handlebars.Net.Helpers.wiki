@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Usage]]
 * Helpers
-  * [[Constant]]
+  * [[Constants]]
   * [[Enumerable]]
   * [[Math]]
   * [[Regex]]
