@@ -1,25 +1,25 @@
 # Custom String Helpers
 These helpers provide some ability to do string manipulation.
 
-* [Helpers.String.Append](#helpersstringappend)
-* [Helpers.String.Ellipsis](#helpersstringellipsis)
-* [Helpers.String.Join](#helpersstringjoin)
-* [Helpers.String.Lowercase](#helpersstringlowercase)
-* [Helpers.String.Occurrences](#helpersstringoccurrences)
-* [Helpers.String.PadLeft](#helpersstringpadleft)
-* [Helpers.String.PadRight](#helpersstringpadright)
-* [Helpers.String.Prepend](#helpersstringprepend)
-* [Helpers.String.Replace](#helpersstringreplace)
-* [Helpers.String.Reverse](#helpersstringreverse)
-* [Helpers.String.Titlecase](#helpersstringtitlecase)
-* [Helpers.String.Trim](#helpersstringtrim)
-* [Helpers.String.TrimLeft](#helpersstringtrimleft)
-* [Helpers.String.TrimRight](#helpersstringtrimright)
-* [Helpers.String.Truncate](#helpersstringtruncate)
-* [Helpers.String.TruncateWords](#helpersstringtruncatewords)
-* [Helpers.String.Uppercase](#helpersstringuppercase)
+* [Append](#append)
+* [Ellipsis](#ellipsis)
+* [Join](#join)
+* [Lowercase](#lowercase)
+* [Occurrences](#occurrences)
+* [PadLeft](#padleft)
+* [PadRight](#padright)
+* [Prepend](#prepend)
+* [Replace](#replace)
+* [Reverse](#reverse)
+* [Titlecase](#titlecase)
+* [Trim](#trim)
+* [TrimLeft](#trimleft)
+* [TrimRight](#trimright)
+* [Truncate](#truncate)
+* [TruncateWords](#truncatewords)
+* [Uppercase](#uppercase)
 ---
-## Helpers.String.Append
+## Append
 |||
 |-|-|
 |**Summary**|Append one string to another|
@@ -41,9 +41,9 @@ These helpers provide some ability to do string manipulation.
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Append a b}}
-{{Helpers.String.Append a " or something"}}
-{{Helpers.String.Append "something or" " another"}}
+{{Append a b}}
+{{Append a " or something"}}
+{{Append "something or" " another"}}
 ```
 **Returns**
 ``` html
@@ -54,7 +54,7 @@ something or another
 ```
 
 ---
-## Helpers.String.Ellipsis
+## Ellipsis
 |||
 |-|-|
 |**Summary**|Truncate a long string and append a ellipsis(...)|
@@ -75,8 +75,8 @@ something or another
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Ellipsis value 10}}
-{{Helpers.String.Ellipsis "something" 5}}
+{{Ellipsis value 10}}
+{{Ellipsis "something" 5}}
 ```
 **Returns**
 ``` html
@@ -86,7 +86,7 @@ somet...
 ```
 
 ---
-## Helpers.String.Join
+## Join
 |||
 |-|-|
 |**Summary**|Join multiple strings together separated by the specified separator|
@@ -113,11 +113,11 @@ somet...
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Join stringArray " "}}
-{{Helpers.String.Join stringArray}}
-{{Helpers.String.Join "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
-{{Helpers.String.Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
-{{Helpers.String.Join "Lorem" "ipsum" "dolor" "sit" "amet"}}
+{{Join stringArray " "}}
+{{Join stringArray}}
+{{Join "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
+{{Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
+{{Join "Lorem" "ipsum" "dolor" "sit" "amet"}}
 ```
 **Returns**
 ``` html
@@ -130,12 +130,12 @@ Loremametipsumametdolorametsit
 ```
 
 > **NOTE:** The last call in the examples, if you pass in multiple strings instead of a string array, and there are more than **two** strings passed in, it treats the final string as the separator/delimiator. This means that if you tried
-`{{Helpers.String.Join "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{Helpers.String.Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
+`{{Join "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
 
 
 
 ---
-## Helpers.String.Lowercase
+## Lowercase
 |||
 |-|-|
 |**Summary**|Convert string to lowercase|
@@ -155,8 +155,8 @@ Loremametipsumametdolorametsit
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Lowercase value}}
-{{Helpers.String.Lowercase "SOMETHING"}}
+{{Lowercase value}}
+{{Lowercase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -166,7 +166,7 @@ something
 ```
 
 ---
-## Helpers.String.Occurrences
+## Occurrences
 |||
 |-|-|
 |**Summary**|Count number of times a substring appears in base string|
@@ -190,11 +190,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Occurrences value match}}
-{{Helpers.String.Occurrences value match ignoreCase}}
-{{Helpers.String.Occurrences value "string"}}
-{{Helpers.String.Occurrences value "string" true}}
-{{Helpers.String.Occurrences "something somewhere" "some"}}
+{{Occurrences value match}}
+{{Occurrences value match ignoreCase}}
+{{Occurrences value "string"}}
+{{Occurrences value "string" true}}
+{{Occurrences "something somewhere" "some"}}
 ```
 **Returns**
 ``` html
@@ -206,7 +206,7 @@ something
 2
 ```
 ---
-## Helpers.String.PadLeft
+## PadLeft
 |||
 |-|-|
 |**Summary**|Pad left input string with the padding character for a specified total length.|
@@ -228,11 +228,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{Helpers.String.PadLeft value 10 "0"}}
-2. {{Helpers.String.PadLeft value "10" "0"}}
-3. {{Helpers.String.PadLeft "custom-string" 15 "0"}}
-4. {{Helpers.String.PadLeft value 15 "more-than-1-chars"}}
-5. {{Helpers.String.PadLeft "custom-string" 15 "more-than-1-chars"}}
+1. {{PadLeft value 10 "0"}}
+2. {{PadLeft value "10" "0"}}
+3. {{PadLeft "custom-string" 15 "0"}}
+4. {{PadLeft value 15 "more-than-1-chars"}}
+5. {{PadLeft "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
@@ -245,7 +245,7 @@ something
 
 ```
 ---
-## Helpers.String.PadRight
+## PadRight
 |||
 |-|-|
 |**Summary**|Pad right input string with the padding character for a specified total length.|
@@ -267,11 +267,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{Helpers.String.PadRight value 10 "0"}}
-2. {{Helpers.String.PadRight value "10" "0"}}
-3. {{Helpers.String.PadRight "custom-string" 15 "0"}}
-4. {{Helpers.String.PadRight value 15 "more-than-1-chars"}}
-5. {{Helpers.String.PadRight "custom-string" 15 "more-than-1-chars"}}
+1. {{PadRight value 10 "0"}}
+2. {{PadRight value "10" "0"}}
+3. {{PadRight "custom-string" 15 "0"}}
+4. {{PadRight value 15 "more-than-1-chars"}}
+5. {{PadRight "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
@@ -284,7 +284,7 @@ something
 
 ```
 ---
-## Helpers.String.Prepend
+## Prepend
 |||
 |-|-|
 |**Summary**|Prepend one string to another|
@@ -306,9 +306,9 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Prepend b a}}
-{{Helpers.String.Prepend a "something or "}}
-{{Helpers.String.Prepend "another" "something or "}}
+{{Prepend b a}}
+{{Prepend a "something or "}}
+{{Prepend "another" "something or "}}
 ```
 **Returns**
 ``` html
@@ -319,7 +319,7 @@ something or another
 ```
 
 ---
-## Helpers.String.Replace
+## Replace
 |||
 |-|-|
 |**Summary**|Replace matching substrings within a string with something else.|
@@ -343,11 +343,11 @@ something or another
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Replace value match replacement}}
-{{Helpers.String.Replace value match "test"}}
-{{Helpers.String.Replace value "string" "test"}}
-{{Helpers.String.Replace value "string" replacement}}
-{{Helpers.String.Replace "something somewhere" "some" "test"}}
+{{Replace value match replacement}}
+{{Replace value match "test"}}
+{{Replace value "string" "test"}}
+{{Replace value "string" replacement}}
+{{Replace "something somewhere" "some" "test"}}
 ```
 **Returns**
 ``` html
@@ -360,7 +360,7 @@ testthing testwhere
 ```
 
 ---
-## Helpers.String.Reverse
+## Reverse
 |||
 |-|-|
 |**Summary**|Reverse a string|
@@ -380,8 +380,8 @@ testthing testwhere
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Reverse value}}
-{{Helpers.String.Reverse "SOMETHING"}}
+{{Reverse value}}
+{{Reverse "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -391,7 +391,7 @@ GNIHTEMOS
 ```
 
 ---
-## Helpers.String.Titlecase
+## Titlecase
 |||
 |-|-|
 |**Summary**|Convert string to titlecase|
@@ -411,8 +411,8 @@ GNIHTEMOS
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Titlecase value}}
-{{Helpers.String.Titlecase "SOMETHING"}}
+{{Titlecase value}}
+{{Titlecase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -422,7 +422,7 @@ Something
 ```
 
 ---
-## Helpers.String.Trim
+## Trim
 |||
 |-|-|
 |**Summary**|Trim whitespace from left and right side of string|
@@ -442,8 +442,8 @@ Something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Trim value}}
-{{Helpers.String.Trim "      SOMETHING      "}}
+{{Trim value}}
+{{Trim "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -453,7 +453,7 @@ SOMETHING
 ```
 
 ---
-## Helpers.String.TrimLeft
+## TrimLeft
 |||
 |-|-|
 |**Summary**|Trim whitespace from left side of string|
@@ -473,8 +473,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.TrimLeft value}}
-{{Helpers.String.TrimLeft "      SOMETHING      "}}
+{{TrimLeft value}}
+{{TrimLeft "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -484,7 +484,7 @@ SOMETHING
 ```
 
 ---
-## Helpers.String.TrimRight
+## TrimRight
 |||
 |-|-|
 |**Summary**|Trim whitespace from right side of string|
@@ -504,8 +504,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.TrimRight value}}
-{{Helpers.String.TrimRight "      SOMETHING      "}}
+{{TrimRight value}}
+{{TrimRight "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -515,7 +515,7 @@ SOMETHING
 ```
 
 ---
-## Helpers.String.Truncate
+## Truncate
 |||
 |-|-|
 |**Summary**|Truncate a long string and append a suffix(if set)|
@@ -537,10 +537,10 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Truncate value 10}}
-{{Helpers.String.Truncate value 10 "..."}}
-{{Helpers.String.Truncate "something" 5}}
-{{Helpers.String.Truncate "something" 5 "test"}}
+{{Truncate value 10}}
+{{Truncate value 10 "..."}}
+{{Truncate "something" 5}}
+{{Truncate "something" 5 "test"}}
 ```
 **Returns**
 ``` html
@@ -552,7 +552,7 @@ somettest
 ```
 
 ---
-## Helpers.String.TruncateWords
+## TruncateWords
 |||
 |-|-|
 |**Summary**|Truncate a long string and base truncation on the number of words instead of characters and append a suffix(if set)|
@@ -574,10 +574,10 @@ somettest
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.TruncateWords value 10}}
-{{Helpers.String.TruncateWords value 10 "..."}}
-{{Helpers.String.TruncateWords "something wicked this way comes" 2}}
-{{Helpers.String.TruncateWords "something wicked this way comes" 2 "test"}}
+{{TruncateWords value 10}}
+{{TruncateWords value 10 "..."}}
+{{TruncateWords "something wicked this way comes" 2}}
+{{TruncateWords "something wicked this way comes" 2 "test"}}
 ```
 **Returns**
 ``` html
@@ -589,7 +589,7 @@ something wickedtest
 ```
 
 ---
-## Helpers.String.Uppercase
+## Uppercase
 |||
 |-|-|
 |**Summary**|Convert string to uppercase|
@@ -609,8 +609,8 @@ something wickedtest
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Helpers.String.Lowercase value}}
-{{Helpers.String.Lowercase "something"}}
+{{Lowercase value}}
+{{Lowercase "something"}}
 ```
 **Returns**
 ``` html
