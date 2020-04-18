@@ -7,3 +7,4 @@
   * [[Math]]
   * [[Regex]]
   * [[String]]
+  * [[Url]]
