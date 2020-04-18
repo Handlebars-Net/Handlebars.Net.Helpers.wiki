@@ -3,7 +3,6 @@ These helpers provide some ability to manage strings for use within a url.
 
 * [Url.DecodeUri](#decodeuri)
 * [Url.EncodeUri](#encodeuri)
-* [Url.StripProtocol](#stripprotocol)
 
 ---
 ## Url.DecodeUri
@@ -65,35 +64,4 @@ arinet/HandlebarDocs/blob/master/customHelpers/url.md#decodeuri
 <strong>result:</strong>
 arinet%2FHandlebarDocs%2Fblob%2Fmaster%2FcustomHelpers%2Furl.md%23encodeuri
 %2Fsearch%2Finventory%2Fbrand%2FPolaris+Industries%2Fsort%2Fbest-match
-```
-
----
-## Url.StripProtocol
-|||
-|-|-|
-|**Summary**|Remove protocol from url|
-|**Returns**|Protocol free url|
-|**Remarks**||
-|||
-|**Parameters**||
-|_str_|Url to remove protocol from|
-
-### Example
-**Context**
-``` json
-{
-    "value": "https://github.com/arinet/HandlebarDocs/blob/master/customHelpers/url.md#stripprotocol"
-}
-```
-**Usage**
-``` handlebars
-<strong>result:</strong>
-{{Url.StripProtocol value}}
-{{Url.StripProtocol "https://www.duluthlawnandsport.com/s/search/inventory/brand/Polaris%20Industries/sort/best-match"}}
-```
-**Returns**
-``` html
-<strong>result:</strong>
-//github.com/arinet/HandlebarDocs/blob/master/customHelpers/url.md#stripprotocol
-//www.duluthlawnandsport.com/s/search/inventory/brand/Polaris%20Industries/sort/best-match
 ```
