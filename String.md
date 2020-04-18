@@ -1,29 +1,29 @@
 # Custom String Helpers
 These helpers provide some ability to do string manipulation.
 
-* [Append](#append)
-* Camelcase
-* Capitalize
-* [Ellipsis](#ellipsis)
-* IsString
-* [Join](#join)
-* [Lowercase](#lowercase)
-* [Occurrences](#occurrences) `TODO`
-* PascalCase
-* [PadLeft](#padleft) `TODO`
-* [PadRight](#padright) `TODO`
-* [Prepend](#prepend)
-* [Replace](#replace)
-* [Reverse](#reverse)
-* Split
-* StartsWith
-* [Titlecase](#titlecase)
-* [Trim](#trim)
-* [TrimLeft](#trimleft)
-* [TrimRight](#trimright)
-* [Truncate](#truncate)
-* [TruncateWords](#truncatewords) `TODO`
-* [Uppercase](#uppercase)
+* [String.Append](#append)
+* String.Camelcase
+* String.Capitalize
+* [String.Ellipsis](#ellipsis)
+* String.IsString
+* [String.Join](#join)
+* [String.Lowercase](#lowercase)
+* [String.Occurrences](#occurrences) `TODO`
+* String.PascalCase
+* [String.PadLeft](#padleft) `TODO`
+* [String.PadRight](#padright) `TODO`
+* [String.Prepend](#prepend)
+* [String.Replace](#replace)
+* [String.Reverse](#reverse)
+* String.Split
+* String.StartsWith
+* [String.Titlecase](#titlecase)
+* [String.Trim](#trim)
+* [String.TrimLeft](#trimleft)
+* [String.TrimRight](#trimright)
+* [String.Truncate](#truncate)
+* [String.TruncateWords](#truncatewords) `TODO`
+* [String.Uppercase](#uppercase)
 ---
 ## Append
 |||
