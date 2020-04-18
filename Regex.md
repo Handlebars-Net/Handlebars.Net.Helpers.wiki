@@ -1,7 +1,7 @@
 # Custom Regex Block Helpers
 These block helpers allow for performing regex operations on strings
 
-* [IsMatch](#ismatch)
+* [Regex.IsMatch](#ismatch)
 
 ---
 ## IsMatch
