@@ -1,18 +1,18 @@
 # Custom Enumerable Block Helpers
 These block helpers allow for some simple selecting, querying, filtering on arrays, lists and collections.
 
-* Average
-* [Distinct](#distinct)
-* IsEmpty
-* [IsFirst](#isfirst)
-* [IsLast](#islast)
-* Max
-* Min
-* [Page](#page)
-* [Reverse](#reverse)
-* [Skip](#skip)
-* Sum
-* [Take](#take)
+* Enumerable.Average
+* [Enumerable.Distinct](#distinct)
+* Enumerable.IsEmpty
+* [Enumerable.IsFirst](#isfirst)
+* [Enumerable.IsLast](#islast)
+* Enumerable.Max
+* Enumerable.Min
+* [Enumerable.Page](#page)
+* [Enumerable.Reverse](#reverse)
+* [Enumerable.Skip](#skip)
+* Enumerable.Sum
+* [Enumerable.Take](#take)
 
 ---
 ## Distinct
