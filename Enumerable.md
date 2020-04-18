@@ -1,6 +1,7 @@
 # Custom Enumerable Block Helpers
 These block helpers allow for some simple selecting, querying, filtering on arrays, lists and collections.
 
+* Average
 * [Distinct](#distinct)
 * IsEmpty
 * [IsFirst](#isfirst)
