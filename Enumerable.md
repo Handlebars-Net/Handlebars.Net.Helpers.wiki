@@ -14,6 +14,7 @@ These block helpers allow for selecting, querying, filtering arrays, lists and c
 * [Reverse](#reverse) `TODO`
 * [Select](#select) `TODO`
 * [Skip](#skip)
+* Sum
 * [Sort](#sort) `TODO`
 * [Take](#take) `TODO`
 
