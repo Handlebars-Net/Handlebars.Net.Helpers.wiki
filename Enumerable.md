@@ -5,7 +5,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 * IsEmpty
 * [IsFirst](#isfirst)
 * [IsLast](#islast)
-* [Page](#page) `TODO`
+* [Page](#page)
 * [Reverse](#reverse)
 * [Skip](#skip)
 * Sum
