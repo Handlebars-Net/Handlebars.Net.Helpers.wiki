@@ -44,7 +44,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#Distinct array}}
+{{#Enumerable.Distinct array}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -55,7 +55,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Distinct}}
 
-{{#Distinct badInput}}
+{{#Enumerable.Distinct badInput}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -105,13 +105,13 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#IsFirst array "one"}}
+{{#Enumerable.IsFirst array "one"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
 {{/IsFirst}}
 
-{{#IsFirst array "two"}}
+{{#Enumerable.IsFirst array "two"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
@@ -151,13 +151,13 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#IsLast array "one"}}
+{{#Enumerable.IsLast array "one"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
 {{/IsLast}}
 
-{{#IsLast array "three"}}
+{{#Enumerable.IsLast array "three"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
@@ -204,7 +204,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#Page array 2 2}}
+{{#Enumerable.Page array 2 2}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -215,7 +215,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Page}}
 
-{{#Page badInput 1 3}}
+{{#Enumerable.Page badInput 1 3}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -226,7 +226,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Page}}
 
-{{#Page array 1 -1}}
+{{#Enumerable.Page array 1 -1}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -237,7 +237,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Page}}
 
-{{#Page array 0 2}}
+{{#Enumerable.Page array 0 2}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -294,7 +294,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>Result:</strong>
-{{#Reverse array}}
+{{#Enumerable.Reverse array}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -306,7 +306,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Reverse}}
 
 <strong>Input Not an Array Result:</strong>
-{{#Reverse badInput}}
+{{#Enumerable.Reverse badInput}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -382,7 +382,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
             "type": {
                 "id": 7,
                 "name": "type3",
-                "color": "red"               
+                "color": "red"
             }
         }
     ],
@@ -394,7 +394,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>Direct Property:</strong>
-{{#Select array "name"}}
+{{#Enumerable.Select array "name"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -406,7 +406,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Select}}
 
 <strong>Object Property:</strong>
-{{#Select array "type"}}
+{{#Enumerable.Select array "type"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -418,7 +418,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Select}}
 
 <strong>Nested Property:</strong>
-{{#Select array "type.name"}}
+{{#Enumerable.Select array "type.name"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -430,7 +430,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Select}}
 
 <strong>Property Exists in Some Elements:</strong>
-{{#Select array "type.color"}}
+{{#Enumerable.Select array "type.color"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -442,7 +442,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Select}}
 
 <strong>Property Doesen't Exist:</strong>
-{{#Select array "doesnotexist"}}
+{{#Enumerable.Select array "doesnotexist"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -454,7 +454,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 {{/Select}}
 
 <strong>Input Not an Array:</strong>
-{{#Select notArray "id"}}
+{{#Enumerable.Select notArray "id"}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -541,7 +541,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#Skip array 2}}
+{{#Enumerable.Skip array 2}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -552,7 +552,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Skip}}
 
-{{#Skip badInput 1}}
+{{#Enumerable.Skip badInput 1}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -603,7 +603,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#Take array 2}}
+{{#Enumerable.Take array 2}}
     <strong>True</strong>
     <ul>
     {{#each this}}
@@ -614,7 +614,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
     <strong>False</strong>
 {{/Take}}
 
-{{#Take badInput 1}}
+{{#Enumerable.Take badInput 1}}
     <strong>True</strong>
     <ul>
     {{#each this}}
