@@ -1,14 +1,21 @@
 # Custom Math Helpers
 These helpers provide the ability to perform some calculations within a template.
 
-* [Add](#add)
+* [Add / Plus](#add)
+* Abs
+* Avg
 * [Ceiling](#ceiling)
 * [Divide](#divide)
 * [Floor](#floor)
-* [Mod](#mod)
-* [Multiply](#multiply)
+* Max
+* Min
+* [Modulo](#mod)
+* [Multiply / Times](#multiply)
+* Power
 * [Round](#round)
-* [Subtract](#subtract)
+* Sign
+* [Subtract / Minus](#subtract)
+* Sqrt
 
 ---
 ## Add
