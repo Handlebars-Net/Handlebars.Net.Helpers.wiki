@@ -49,9 +49,9 @@ These helpers provide some ability to do string manipulation.
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Append a b}}
-{{Append a " or something"}}
-{{Append "something or" " another"}}
+{{StringAppend a b}}
+{{StringAppend a " or something"}}
+{{StringAppend "something or" " another"}}
 ```
 **Returns**
 ``` html
@@ -143,8 +143,8 @@ c29tZXRoaW5nIHdpY2tlZCB0aGlzIHdheSBjb21lcw==
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Ellipsis value 10}}
-{{Ellipsis "something" 5}}
+{{StringEllipsis value 10}}
+{{StringEllipsis "something" 5}}
 ```
 **Returns**
 ``` html
@@ -181,11 +181,11 @@ somet...
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Join stringArray " "}}
-{{Join stringArray}}
-{{Join "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
-{{Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
-{{Join "Lorem" "ipsum" "dolor" "sit" "amet"}}
+{{StringJoin stringArray " "}}
+{{StringJoin stringArray}}
+{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
+{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
+{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet"}}
 ```
 **Returns**
 ``` html
@@ -198,7 +198,7 @@ Loremametipsumametdolorametsit
 ```
 
 > **NOTE:** The last call in the examples, if you pass in multiple strings instead of a string array, and there are more than **two** strings passed in, it treats the final string as the separator/delimiator. This means that if you tried
-`{{Join "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
+`{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
 
 
 
@@ -223,8 +223,8 @@ Loremametipsumametdolorametsit
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Lowercase value}}
-{{Lowercase "SOMETHING"}}
+{{StringLowercase value}}
+{{StringLowercase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -258,11 +258,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Occurrences value match}}
-{{Occurrences value match ignoreCase}}
-{{Occurrences value "string"}}
-{{Occurrences value "string" true}}
-{{Occurrences "something somewhere" "some"}}
+{{StringOccurrences value match}}
+{{StringOccurrences value match ignoreCase}}
+{{StringOccurrences value "string"}}
+{{StringOccurrences value "string" true}}
+{{StringOccurrences "something somewhere" "some"}}
 ```
 **Returns**
 ``` html
@@ -296,11 +296,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{PadLeft value 10 "0"}}
-2. {{PadLeft value "10" "0"}}
-3. {{PadLeft "custom-string" 15 "0"}}
-4. {{PadLeft value 15 "more-than-1-chars"}}
-5. {{PadLeft "custom-string" 15 "more-than-1-chars"}}
+1. {{StringPadLeft value 10 "0"}}
+2. {{StringPadLeft value "10" "0"}}
+3. {{StringPadLeft "custom-string" 15 "0"}}
+4. {{StringPadLeft value 15 "more-than-1-chars"}}
+5. {{StringPadLeft "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
@@ -335,11 +335,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{PadRight value 10 "0"}}
-2. {{PadRight value "10" "0"}}
-3. {{PadRight "custom-string" 15 "0"}}
-4. {{PadRight value 15 "more-than-1-chars"}}
-5. {{PadRight "custom-string" 15 "more-than-1-chars"}}
+1. {{StringPadRight value 10 "0"}}
+2. {{StringPadRight value "10" "0"}}
+3. {{StringPadRight "custom-string" 15 "0"}}
+4. {{StringPadRight value 15 "more-than-1-chars"}}
+5. {{StringPadRight "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
@@ -374,9 +374,9 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Prepend b a}}
-{{Prepend a "something or "}}
-{{Prepend "another" "something or "}}
+{{StringPrepend b a}}
+{{StringPrepend a "something or "}}
+{{StringPrepend "another" "something or "}}
 ```
 **Returns**
 ``` html
@@ -411,11 +411,11 @@ something or another
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Replace value match replacement}}
-{{Replace value match "test"}}
-{{Replace value "string" "test"}}
-{{Replace value "string" replacement}}
-{{Replace "something somewhere" "some" "test"}}
+{{StringReplace value match replacement}}
+{{StringReplace value match "test"}}
+{{StringReplace value "string" "test"}}
+{{StringReplace value "string" replacement}}
+{{StringReplace "something somewhere" "some" "test"}}
 ```
 **Returns**
 ``` html
@@ -448,8 +448,8 @@ testthing testwhere
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Reverse value}}
-{{Reverse "SOMETHING"}}
+{{StringReverse value}}
+{{StringReverse "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -479,8 +479,8 @@ GNIHTEMOS
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Titlecase value}}
-{{Titlecase "SOMETHING"}}
+{{StringTitlecase value}}
+{{StringTitlecase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -510,8 +510,8 @@ Something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Trim value}}
-{{Trim "      SOMETHING      "}}
+{{StringTrim value}}
+{{StringTrim "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -541,8 +541,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{TrimLeft value}}
-{{TrimLeft "      SOMETHING      "}}
+{{StringTrimLeft value}}
+{{StringTrimLeft "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -572,8 +572,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{TrimRight value}}
-{{TrimRight "      SOMETHING      "}}
+{{StringTrimRight value}}
+{{StringTrimRight "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -604,8 +604,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Truncate value 10}}
-{{Truncate "something" 5}}
+{{StringTruncate value 10}}
+{{StringTruncate "something" 5}}
 ```
 **Returns**
 ``` html
@@ -637,10 +637,10 @@ somet
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{TruncateWords value 10}}
-{{TruncateWords value 10 "..."}}
-{{TruncateWords "something wicked this way comes" 2}}
-{{TruncateWords "something wicked this way comes" 2 "test"}}
+{{StringTruncateWords value 10}}
+{{StringTruncateWords value 10 "..."}}
+{{StringTruncateWords "something wicked this way comes" 2}}
+{{StringTruncateWords "something wicked this way comes" 2 "test"}}
 ```
 **Returns**
 ``` html
@@ -672,8 +672,8 @@ something wickedtest
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Lowercase value}}
-{{Lowercase "something"}}
+{{StringLowercase value}}
+{{StringLowercase "something"}}
 ```
 **Returns**
 ``` html
