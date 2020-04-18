@@ -5,4 +5,5 @@
   * [[Math]]
   * [[Regex]]
   * [[String]]
+  * [[Url]]
 
