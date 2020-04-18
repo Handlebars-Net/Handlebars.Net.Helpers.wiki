@@ -17,7 +17,7 @@ These helpers provide some ability to do string manipulation.
 * [Reverse](#reverse)
 * Split
 * StartsWith
-* [Titlecase](#titlecase) `TODO`
+* [Titlecase](#titlecase)
 * [Trim](#trim)
 * [TrimLeft](#trimleft)
 * [TrimRight](#trimright)
