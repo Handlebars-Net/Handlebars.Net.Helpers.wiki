@@ -6,6 +6,8 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 * IsEmpty
 * [IsFirst](#isfirst)
 * [IsLast](#islast)
+* Max
+* Min
 * [Page](#page)
 * [Reverse](#reverse)
 * [Skip](#skip)
