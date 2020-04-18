@@ -1,8 +1,7 @@
 # Custom Enumerable Block Helpers
 These block helpers allow for selecting, querying, filtering arrays, lists and collections.
 
-* [Distinct](#distinct) `TODO`
-* [DistinctBy](#distinctby) `TODO`
+* [Distinct](#distinct)
 * [Filter](#filter) `TODO`
 * IsEmpty
 * [IsFirst](#isfirst) `TODO`
@@ -83,128 +82,6 @@ These block helpers allow for selecting, querying, filtering arrays, lists and c
 <strong>False</strong>
 ```
 
----
-## DistinctBy
-|||
-|-|-|
-|**Summary**|Return a collection of distinct properties from an array|
-|**Returns**|Updated collection of distinct elements|
-|**Remarks**|If input is not an array, this will drop into the else block. **Note**: this can be used with an array of maps/objects, it does not need to be an array of simple types(string, numeric, bool, etc..)|
-||If property is not found, this will return an empty array|
-||If property exists in some elements, but not others, this will return only those elements that contain the property|
-|||
-|**Parameters**||
-|_input_|Array of objects to make distinct|
-|_property_|Property to match on|
-
-### Example
-**Context**
-``` json
-{
-    "array": [
-        {
-            "id": 1,
-            "name": "test1",
-            "type": {
-                "id": 5,
-                "name": "type1"
-            }
-        },
-        {
-            "id": 2,
-            "name": "test2",
-            "type": {
-                "id": 5,
-                "name": "type1",
-                "color": "blue"
-            }
-        },
-        {
-            "id": 3,
-            "name": "test2",
-            "type": {
-                "id": 6,
-                "name": "type2",
-                "color": "red"
-            }
-        },
-        {
-            "id": 4,
-            "name": "test3",
-            "type": {
-                "id": 7,
-                "name": "type3",
-                "color": "red"               
-            }
-        }
-    ],
-    "notArray": {
-        "id": 1
-    }
-}
-```
-**Usage**
-``` handlebars
-<strong>Direct Property:</strong>
-{{#DistinctBy array "name"}}
-    <strong>True</strong>
-    <ul>
-    {{#each this}}
-        <li>Value: {{this.name}}</li>
-    {{/each}}
-    </ul>
-{{else}}
-    <strong>False</strong>
-{{/DistinctBy}}
-
-<strong>Nested Property:</strong>
-{{#DistinctBy array "type.id"}}
-    <strong>True</strong>
-    <ul>
-    {{#each this}}
-        <li>Value: {{this.type.id}}</li>
-    {{/each}}
-    </ul>
-{{else}}
-    <strong>False</strong>
-{{/DistinctBy}}
-
-<strong>Property Doesen't Exist:</strong>
-{{#DistinctBy array "doesnotexist"}}
-    <strong>True</strong>
-    <ul>
-    {{#each this}}
-        <li>Value: {{this.id}}</li>
-    {{/each}}
-    </ul>
-{{else}}
-    <strong>False</strong>
-{{/DistinctBy}}
-
-<strong>Property Exists in Some Elements:</strong>
-{{#DistinctBy array "type.color"}}
-    <strong>True</strong>
-    <ul>
-    {{#each this}}
-        <li>Value: {{this.id}}</li>
-    {{/each}}
-    </ul>
-{{else}}
-    <strong>False</strong>
-{{/DistinctBy}}
-
-<strong>Input Not an Array:</strong>
-{{#DistinctBy notArray "id"}}
-    <strong>True</strong>
-    <ul>
-    {{#each this}}
-        <li>Value: {{this.id}}</li>
-    {{/each}}
-    </ul>
-{{else}}
-    <strong>False</strong>
-{{/DistinctBy}}
-```
 **Returns**
 ``` html
 <strong>Direct Property:</strong>
