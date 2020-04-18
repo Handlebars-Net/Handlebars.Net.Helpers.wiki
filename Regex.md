@@ -26,23 +26,23 @@ These block helpers allow for performing regex operations on strings
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{#IsMatch value "(blob|master|test)"}}
+{{#Regex.IsMatch value "(blob|master|test)"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
-{{/IsMatch}}
+{{/Regex.IsMatch}}
 
-{{#IsMatch value "/d+/"}}
+{{#Regex.IsMatch value "/d+/"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
-{{/IsMatch}}
+{{/Regex.IsMatch}}
 
-{{#IsMatch value "ari[^n]"}}
+{{#Regex.IsMatch value "ari[^n]"}}
     <strong>True</strong>
 {{else}}
     <strong>False</strong>
-{{/IsMatch}}
+{{/Regex.IsMatch}}
 ```
 **Returns**
 ``` html
@@ -70,16 +70,16 @@ These block helpers allow for performing regex operations on strings
   **Usage**
   ``` handlebars
   <strong>result:</strong>
-  {{#IsMatch lower "abc"}}
+  {{#Regex.IsMatch lower "abc"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
-  {{#IsMatch upper "abc"}}
+  {{/Regex.IsMatch}}
+  {{#Regex.IsMatch upper "abc"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
+  {{/Regex.IsMatch}}
   ```
 
   **Returns**
@@ -93,11 +93,11 @@ These block helpers allow for performing regex operations on strings
 
   ``` handlebars
   <strong>result:</strong>
-  {{#IsMatch upper "abc" "i"}}
+  {{#Regex.IsMatch upper "abc" "i"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
+  {{/Regex.IsMatch}}
   ```
 
   **Returns**
@@ -123,16 +123,16 @@ These block helpers allow for performing regex operations on strings
   **Usage**
   ``` handlebars
   <strong>result:</strong>
-  {{#IsMatch input "^\d+$"}}
+  {{#Regex.IsMatch input "^\d+$"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
-  {{#IsMatch input "^\d+$" "m"}}
+  {{/Regex.IsMatch}}
+  {{#Regex.IsMatch input "^\d+$" "m"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
+  {{/Regex.IsMatch}}
   ```
 
   **Returns**
@@ -157,16 +157,16 @@ These block helpers allow for performing regex operations on strings
   **Usage**
   ``` handlebars
   <strong>result:</strong>
-  {{#IsMatch input ".123"}}
+  {{#Regex.IsMatch input ".123"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
-  {{#IsMatch input ".123" "s"}}
+  {{/Regex.IsMatch}}
+  {{#Regex.IsMatch input ".123" "s"}}
       <strong>True</strong>
   {{else}}
       <strong>False</strong>
-  {{/IsMatch}}
+  {{/Regex.IsMatch}}
   ```
 
   **Returns**
