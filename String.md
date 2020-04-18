@@ -2,6 +2,8 @@
 These helpers provide some ability to do string manipulation.
 
 * [String.Append](#append)
+* [String.Base64Decode](#base64decode)
+* [String.Base64Encode](#base64encode)
 * String.Camelcase
 * String.Capitalize
 * [String.Ellipsis](#ellipsis)
@@ -58,7 +60,67 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia urna le
 Lorem ipsum dolor sit amet or something
 something or another
 ```
+---
+## String.Base64Decode
+|||
+|-|-|
+|**Summary**|Base64 decode string|
+|**Returns**|Decoded string|
+|**Remarks**||
+|||
+|**Parameters**||
+|_str_|Base64 encoded string to decode|
 
+### Example
+**Context**
+``` json
+{
+    "value": "TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQsIGNvbnNlY3RldHVyIGFkaXBpc2NpbmcgZWxpdC4gVml2YW11cyBsYWNpbmlhIHVybmEgbGVjdHVzLg=="
+}
+```
+**Usage**
+``` handlebars
+<strong>result:</strong>
+{{String.Base64Decode value}}
+{{String.Base64Decode "c29tZXRoaW5nIHdpY2tlZCB0aGlzIHdheSBjb21lcw=="}}
+```
+**Returns**
+``` html
+<strong>result:</strong>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia urna lectus.
+something wicked this way comes
+```
+
+---
+## Base64Encode
+|||
+|-|-|
+|**Summary**|Base64 encode string|
+|**Returns**|Base64 encoded string|
+|**Remarks**||
+|||
+|**Parameters**||
+|_str_|String to Baes64 encode|
+
+### Example
+**Context**
+``` json
+{
+    "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia urna lectus."
+}
+```
+**Usage**
+``` handlebars
+<strong>result:</strong>
+{{String.Base64Encode value}}
+{{String.Base64Encode "something wicked this way comes"}}
+```
+**Returns**
+``` html
+<strong>result:</strong>
+TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQsIGNvbnNlY3RldHVyIGFkaXBpc2NpbmcgZWxpdC4gVml2YW11cyBsYWNpbmlhIHVybmEgbGVjdHVzLg==
+c29tZXRoaW5nIHdpY2tlZCB0aGlzIHdheSBjb21lcw==
+```
 ---
 ## Ellipsis
 |||
@@ -68,7 +130,7 @@ something or another
 |**Remarks**||
 |||
 |**Parameters**||
-|_str_|String to trucate|
+|_str_|String to truncate|
 |_limit_|Max number of characters in final string(excluding ellipsis)|
 
 ### Example
