@@ -41,10 +41,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Add a b}}
-{{Add b c}}
-{{Add c 4}}
-{{Add 4 5}}
+{{Math.Add a b}}
+{{Math.Add b c}}
+{{Math.Add c 4}}
+{{Math.Add 4 5}}
 ```
 **Returns**
 ``` html
@@ -78,10 +78,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Ceiling a}}
-{{Ceiling b}}
-{{Ceiling c}}
-{{Ceiling 4.89}}
+{{Math.Ceiling a}}
+{{Math.Ceiling b}}
+{{Math.Ceiling c}}
+{{Math.Ceiling 4.89}}
 ```
 **Returns**
 ``` html
@@ -116,10 +116,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Divide a b}}
-{{Divide b c}}
-{{Divide c 4}}
-{{Divide 4 5}}
+{{Math.Divide a b}}
+{{Math.Divide b c}}
+{{Math.Divide c 4}}
+{{Math.Divide 4 5}}
 ```
 **Returns**
 ``` html
@@ -153,10 +153,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Floor a}}
-{{Floor b}}
-{{Floor c}}
-{{Floor 4.89}}
+{{Math.Floor a}}
+{{Math.Floor b}}
+{{Math.Floor c}}
+{{Math.Floor 4.89}}
 ```
 **Returns**
 ``` html
@@ -191,10 +191,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Mod a b}}
-{{Mod b c}}
-{{Mod c 4}}
-{{Mod 4 5}}
+{{Math.Mod a b}}
+{{Math.Mod b c}}
+{{Math.Mod c 4}}
+{{Math.Mod 4 5}}
 ```
 **Returns**
 ``` html
@@ -229,10 +229,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Multiply a b}}
-{{Multiply b c}}
-{{Multiply c 4}}
-{{Multiply 4 5}}
+{{Math.Multiply a b}}
+{{Math.Multiply b c}}
+{{Math.Multiply c 4}}
+{{Math.Multiply 4 5}}
 ```
 **Returns**
 ``` html
@@ -266,10 +266,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Round a}}
-{{Round b}}
-{{Round c}}
-{{Round 4.89}}
+{{Math.Round a}}
+{{Math.Round b}}
+{{Math.Round c}}
+{{Math.Round 4.89}}
 ```
 **Returns**
 ``` html
@@ -304,10 +304,10 @@ These helpers provide the ability to perform some calculations within a template
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Subtract a b}}
-{{Subtract b c}}
-{{Subtract c 2}}
-{{Subtract 2 5}}
+{{Math.Subtract a b}}
+{{Math.Subtract b c}}
+{{Math.Subtract c 2}}
+{{Math.Subtract 2 5}}
 ```
 **Returns**
 ``` html
