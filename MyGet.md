@@ -1,9 +1,9 @@
-# MyGet
-CI builds for `Handlebars.Net.Helpers` are available at this feed: https://www.myget.org/F/handlebars_net_helpers/api/v3/index.json 
+CI preview builds for `Handlebars.Net.Helpers` are available at this feed: https://www.myget.org/F/handlebars_net_helpers/api/v3/index.json 
 
 ## Configuration in Visual Studio
 ### Add Feed
 1. Click the wheel
+
 ![Settings](https://raw.githubusercontent.com/StefH/Handlebars.Net.Helpers/master/resources/nuget-settings.png)
 
 2. Add a new feed
