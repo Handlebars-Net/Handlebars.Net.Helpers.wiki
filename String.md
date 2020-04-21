@@ -6,6 +6,7 @@ These helpers provide some ability to do string manipulation.
 * [String.Base64Encode](#base64encode)
 * String.Camelcase
 * String.Capitalize
+* String.Contains
 * [String.Ellipsis](#ellipsis)
 * String.IsString
 * [String.Join](#join)
