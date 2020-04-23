@@ -1,7 +1,7 @@
 # Custom String Helpers
 These helpers provide some ability to do string manipulation.
 
-* [String.Append](#append)
+* [String.Append / String.Concat](#append)
 * [String.Base64Decode](#base64decode)
 * [String.Base64Encode](#base64encode)
 * String.Camelcase
@@ -16,6 +16,7 @@ These helpers provide some ability to do string manipulation.
 * [String.PadLeft](#padleft) `TODO`
 * [String.PadRight](#padright) `TODO`
 * [String.Prepend](#prepend)
+* String.Remove
 * [String.Replace](#replace)
 * [String.Reverse](#reverse)
 * String.Split
