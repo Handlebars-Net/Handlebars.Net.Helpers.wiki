@@ -17,6 +17,7 @@ These helpers provide some ability to do string manipulation.
 * [String.PadRight](#padright) `TODO`
 * [String.Prepend](#prepend)
 * String.Remove
+* String.Repeat
 * [String.Replace](#replace)
 * [String.Reverse](#reverse)
 * String.Split
