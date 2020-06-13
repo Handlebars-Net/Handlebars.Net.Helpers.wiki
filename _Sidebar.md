@@ -1,7 +1,7 @@
 # Pages
 * [[Home]]
 * [[Usage]]
-* [[Comptiblity]]
+* [[Compatibility]]
 * Helpers
   * [[Constants]]
   * [[Enumerable]]
