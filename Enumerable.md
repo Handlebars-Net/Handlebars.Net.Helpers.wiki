@@ -10,7 +10,7 @@ These block helpers allow for some simple selecting, querying, filtering on arra
 * Enumerable.Min
 * [Enumerable.Page](#page)
 * [Enumerable.Reverse](#reverse)
-* [Enumerable.Select](#select
+* [Enumerable.Select](#select)
 * [Enumerable.Skip](#skip)
 * Enumerable.Sum
 * [Enumerable.Take](#take)
