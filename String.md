@@ -29,6 +29,8 @@ These helpers provide some ability to do string manipulation.
 * [String.Truncate](#truncate)
 * [String.TruncateWords](#truncatewords) `TODO`
 * [String.Uppercase](#uppercase)
+* [String.Format](#format)
+
 ---
 ## Append
 |||
@@ -675,12 +677,50 @@ something wickedtest
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringLowercase value}}
-{{StringLowercase "something"}}
+{{String.Uppercase value}}
+{{String.Uppercase "something"}}
 ```
 **Returns**
 ``` html
 <strong>result:</strong>
 SOME STRING WITH LOTS OF LOWERCASE LETTERS.
 SOMETHING
+```
+
+
+
+
+
+
+
+---
+## Format
+|||
+|-|-|
+|**Summary**|Format a DateTime as a string|
+|**Returns**|string|
+|**Remarks**||
+|||
+|**Parameters**||
+|_format_|The DateTime format to use |
+
+### Example
+**Context**
+``` c#
+var model = new 
+{
+  x = DateTime.Now
+};
+```
+**Usage**
+``` handlebars
+<strong>result:</strong>
+{{Format x \"yyyy-MMM-dd\"}}
+{{Format (Now) \"yyyy-MMM-dd\"}}
+```
+**Returns**
+``` html
+<strong>result:</strong>
+2020-Jan-27
+2020-Jan-27
 ```
