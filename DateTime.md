@@ -15,12 +15,6 @@
 |_format_|The format to use, can be null|
 
 ### Example
-**Context**
-``` json
-{
-    "x": 
-}
-```
 **Usage**
 ``` handlebars
 {{DateTime.Now}}
