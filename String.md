@@ -54,9 +54,9 @@ These helpers provide some ability to do string manipulation.
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringAppend a b}}
-{{StringAppend a " or something"}}
-{{StringAppend "something or" " another"}}
+{{String.Append a b}}
+{{String.Append a " or something"}}
+{{String.Append "something or" " another"}}
 ```
 **Returns**
 ``` html
@@ -148,8 +148,8 @@ c29tZXRoaW5nIHdpY2tlZCB0aGlzIHdheSBjb21lcw==
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringEllipsis value 10}}
-{{StringEllipsis "something" 5}}
+{{String.Ellipsis value 10}}
+{{String.Ellipsis "something" 5}}
 ```
 **Returns**
 ``` html
@@ -186,11 +186,11 @@ somet...
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringJoin stringArray " "}}
-{{StringJoin stringArray}}
-{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
-{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
-{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet"}}
+{{String.Join stringArray " "}}
+{{String.Join stringArray}}
+{{String.Join "Lorem" "ipsum" "dolor" "sit" "amet" " "}}
+{{String.Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}
+{{String.Join "Lorem" "ipsum" "dolor" "sit" "amet"}}
 ```
 **Returns**
 ``` html
@@ -203,7 +203,7 @@ Loremametipsumametdolorametsit
 ```
 
 > **NOTE:** The last call in the examples, if you pass in multiple strings instead of a string array, and there are more than **two** strings passed in, it treats the final string as the separator/delimiator. This means that if you tried
-`{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{StringJoin "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
+`{{String.Join "Lorem" "ipsum" "dolor" "sit" "amet"}}` and wanted to get back `Loremipsumdolorsitamet`, then you would actually need to add one more string to your list; ex: `{{String.Join "Lorem" "ipsum" "dolor" "sit" "amet" ""}}`
 
 
 
@@ -228,8 +228,8 @@ Loremametipsumametdolorametsit
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringLowercase value}}
-{{StringLowercase "SOMETHING"}}
+{{String.Lowercase value}}
+{{String.Lowercase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -263,11 +263,11 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringOccurrences value match}}
-{{StringOccurrences value match ignoreCase}}
-{{StringOccurrences value "string"}}
-{{StringOccurrences value "string" true}}
-{{StringOccurrences "something somewhere" "some"}}
+{{String.Occurrences value match}}
+{{String.Occurrences value match ignoreCase}}
+{{String.Occurrences value "string"}}
+{{String.Occurrences value "string" true}}
+{{String.Occurrences "something somewhere" "some"}}
 ```
 **Returns**
 ``` html
@@ -301,20 +301,18 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{StringPadLeft value 10 "0"}}
-2. {{StringPadLeft value "10" "0"}}
-3. {{StringPadLeft "custom-string" 15 "0"}}
-4. {{StringPadLeft value 15 "more-than-1-chars"}}
-5. {{StringPadLeft "custom-string" 15 "more-than-1-chars"}}
+1. {{String.PadLeft value 10 "0"}}
+2. {{String.PadLeft "custom-string" 15 "0"}}
+3. {{String.PadLeft value 15 "more-than-1-chars"}}
+4. {{String.PadLeft "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
 <strong>result:</strong>
 1. 0000pad-me
-2. 0000pad-me
-3. 000custom-string
-4. pad-me
-5. custom-string
+2. 000custom-string
+3. pad-me
+4. custom-string
 
 ```
 ---
@@ -340,20 +338,18 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-1. {{StringPadRight value 10 "0"}}
-2. {{StringPadRight value "10" "0"}}
-3. {{StringPadRight "custom-string" 15 "0"}}
-4. {{StringPadRight value 15 "more-than-1-chars"}}
-5. {{StringPadRight "custom-string" 15 "more-than-1-chars"}}
+1. {{String.PadRight value 10 "0"}}
+2. {{String.PadRight "custom-string" 15 "0"}}
+3. {{String.PadRight value 15 "more-than-1-chars"}}
+4. {{String.PadRight "custom-string" 15 "more-than-1-chars"}}
 ```
 **Returns**
 ``` html
 <strong>result:</strong>
 1. pad-me0000
-2. pad-me0000
-3. custom-string000
-4. pad-me
-5. custom-string
+2. custom-string000
+3. pad-me
+4. custom-string
 
 ```
 ---
@@ -379,9 +375,9 @@ something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringPrepend b a}}
-{{StringPrepend a "something or "}}
-{{StringPrepend "another" "something or "}}
+{{String.Prepend b a}}
+{{String.Prepend a "something or "}}
+{{String.Prepend "another" "something or "}}
 ```
 **Returns**
 ``` html
@@ -416,11 +412,11 @@ something or another
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringReplace value match replacement}}
-{{StringReplace value match "test"}}
-{{StringReplace value "string" "test"}}
-{{StringReplace value "string" replacement}}
-{{StringReplace "something somewhere" "some" "test"}}
+{{String.Replace value match replacement}}
+{{String.Replace value match "test"}}
+{{String.Replace value "string" "test"}}
+{{String.Replace value "string" replacement}}
+{{String.Replace "something somewhere" "some" "test"}}
 ```
 **Returns**
 ``` html
@@ -453,8 +449,8 @@ testthing testwhere
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringReverse value}}
-{{StringReverse "SOMETHING"}}
+{{String.Reverse value}}
+{{String.Reverse "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -484,8 +480,8 @@ GNIHTEMOS
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTitlecase value}}
-{{StringTitlecase "SOMETHING"}}
+{{String.Titlecase value}}
+{{String.Titlecase "SOMETHING"}}
 ```
 **Returns**
 ``` html
@@ -515,8 +511,8 @@ Something
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTrim value}}
-{{StringTrim "      SOMETHING      "}}
+{{String.Trim value}}
+{{String.Trim "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -546,8 +542,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTrimLeft value}}
-{{StringTrimLeft "      SOMETHING      "}}
+{{String.TrimLeft value}}
+{{String.TrimLeft "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -577,8 +573,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTrimRight value}}
-{{StringTrimRight "      SOMETHING      "}}
+{{String.TrimRight value}}
+{{String.TrimRight "      SOMETHING      "}}
 ```
 **Returns**
 ``` html
@@ -609,8 +605,8 @@ SOMETHING
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTruncate value 10}}
-{{StringTruncate "something" 5}}
+{{String.Truncate value 10}}
+{{String.Truncate "something" 5}}
 ```
 **Returns**
 ``` html
@@ -642,10 +638,10 @@ somet
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{StringTruncateWords value 10}}
-{{StringTruncateWords value 10 "..."}}
-{{StringTruncateWords "something wicked this way comes" 2}}
-{{StringTruncateWords "something wicked this way comes" 2 "test"}}
+{{String.TruncateWords value 10}}
+{{String.TruncateWords value 10 "..."}}
+{{String.TruncateWords "something wicked this way comes" 2}}
+{{String.TruncateWords "something wicked this way comes" 2 "test"}}
 ```
 **Returns**
 ``` html
@@ -687,12 +683,6 @@ SOME STRING WITH LOTS OF LOWERCASE LETTERS.
 SOMETHING
 ```
 
-
-
-
-
-
-
 ---
 ## Format
 |||
@@ -715,8 +705,8 @@ var model = new
 **Usage**
 ``` handlebars
 <strong>result:</strong>
-{{Format x \"yyyy-MMM-dd\"}}
-{{Format (Now) \"yyyy-MMM-dd\"}}
+{{String.Format x \"yyyy-MMM-dd\"}}
+{{String.Format (Now) \"yyyy-MMM-dd\"}}
 ```
 **Returns**
 ``` html
