@@ -7,6 +7,12 @@ These helpers provide the ability to perform some calculations within a template
 * [Math.Ceiling](#ceiling)
 * [Math.Divide](#divide)
 * [Math.Floor](#floor)
+* Math.Equal
+* Math.GreaterThan
+* Math.GreaterThanEqual
+* Math.LessThan
+* Math.LessThanEqual
+* Math.NotEqual
 * Math.Max
 * Math.Min
 * [Math.Modulo](#mod)
