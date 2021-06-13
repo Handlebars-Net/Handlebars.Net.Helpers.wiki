@@ -1,9 +1,10 @@
 * [[Usage]]
-* Helpers
+* Default Helpers
   * [[Constants]]
   * [[Enumerable]]
   * [[Math]]
   * [[Regex]]
   * [[String]]
   * [[Url]]
-
+* Additional Helpers
+  * [[Humanizer]]
