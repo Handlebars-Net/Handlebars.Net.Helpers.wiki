@@ -8,3 +8,4 @@
   * [[Url]]
 * Additional Helpers
   * [[Humanizer]]
+  * [[DynamicLinq]] 
