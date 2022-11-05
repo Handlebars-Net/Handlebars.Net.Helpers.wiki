@@ -5,6 +5,7 @@
 * Helpers
   * [[Constants]]
   * [[Enumerable]]
+  * [[Environment]]
   * [[Math]]
   * [[Regex]]
   * [[String]]
