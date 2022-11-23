@@ -1,5 +1,6 @@
 * [[Usage]]
 * Default Helpers
+  * [[Boolean]]
   * [[Constants]]
   * [[Enumerable]]
   * [[Environment]]
