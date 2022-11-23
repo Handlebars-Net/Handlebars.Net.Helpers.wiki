@@ -9,6 +9,10 @@ These helpers provide some ability to do string manipulation.
 * String.Contains
 * [String.Ellipsis](#ellipsis)
 * String.IsString
+* String.IsNullOrEmpty
+* String.IsNullOrWhiteSpace
+* String.IsNotNullOrEmpty
+* String.IsNotNullOrWhiteSpace
 * [String.Join](#join)
 * [String.Lowercase](#lowercase)
 * [String.Occurrences](#occurrences) `TODO`
