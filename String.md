@@ -20,7 +20,7 @@ These helpers provide some ability to do string manipulation.
 * String.Repeat
 * [String.Replace](#replace)
 * [String.Reverse](#reverse)
-* String.Split
+* [String.Split](#split)
 * String.StartsWith
 * [String.Titlecase](#titlecase)
 * [String.Trim](#trim)
@@ -457,6 +457,30 @@ testthing testwhere
 <strong>result:</strong>
 .srettel ESACREPPU fo stol HTIW gnirtS emoS
 GNIHTEMOS
+```
+
+---
+## Split
+|||
+|-|-|
+|**Summary**|Split a string |
+|**Returns**|array|
+|**Remarks**||
+|||
+|**Parameters**||
+|_str_|input|
+|_ch_|split character|
+
+### Example
+**Usage**
+``` handlebars
+{{#each (String.Split \"a;b;c\" ';')}}\r\n{{@Key}}:{{@Index}}:{{this}}\r\n{{/each}}
+```
+**Returns**
+```
+0:0:a
+1:1:b
+2:2:c
 ```
 
 ---
