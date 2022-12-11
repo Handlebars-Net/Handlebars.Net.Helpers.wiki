@@ -3,6 +3,7 @@
 * [[Usage]]
 * [[Compatibility]]
 * Helpers
+  * [[Boolean]]
   * [[Constants]]
   * [[Enumerable]]
   * [[Environment]]
