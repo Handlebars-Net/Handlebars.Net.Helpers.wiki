@@ -1,13 +1,15 @@
-# Custom DynamicLinq Block Helpers
+# Custom DynamicLinq Helpers
 These block helpers use [System.Linq.Dynamic.Core](https://github.com/zzzprojects/System.Linq.Dynamic.Core).
 
-* Linq
-* [Expression v1](#expression_v1)
-* [Expression v2](#expression_v2)
+* [DynamicLinq.Expression v1](#expression-v1)
+* [Linq / DynamicLinq.Expression v2](#expression-v2)
+* All
+* . . .
+* [FirstOrDefault](#firstordefault)
 
 
 ---
-## Expression_V1
+## Expression V1
 |||
 |-|-|
 |**Summary**|Execute an expression|
@@ -29,7 +31,7 @@ N/A
 3
 ```
 
-## Expression_V2
+## Expression V2
 |||
 |-|-|
 |**Summary**| Execute an dynamic expression on an object |
@@ -54,4 +56,34 @@ N/A
 **Returns**
 ```
 2013-04-23T18:25:43.511Z
+```
+
+## FirstOrDefault
+|||
+|-|-|
+|**Returns**| Returns the first element of a sequence, or a default value if no element is found. |
+|||
+|**Parameters**||
+|_object_| The source object |
+|_expression_| The dynamic expression (optional) |
+
+### Example
+**Context**
+``` json
+{
+  "data": [
+    "stef",
+    "test",
+    "other"
+  ]
+}
+```
+
+**Usage**
+``` handlebars
+{{#FirstOrDefault data 'Contains("e")'}}
+```
+**Returns**
+```
+"stef", "test"
 ```
