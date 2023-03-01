@@ -13,5 +13,12 @@
   * [[Url]]
 * Additional Helpers
   * [[DynamicLinq]]
+  * [[Humanizer]]
+  * [[Json]]
+  * [[Random]]
+  * [[Xeger]]
+  * [[XPath]]
+
+
 * Development
   * [[Myget]]
