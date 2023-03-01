@@ -2,8 +2,8 @@
 These block helpers use [System.Linq.Dynamic.Core](https://github.com/zzzprojects/System.Linq.Dynamic.Core).
 
 * Linq
-* [Expression v1](#expression v1)
-* [Expression v2](#expression v2)
+* [Expression v1](#expression_v1)
+* [Expression v2](#expression_v2)
 
 
 ---
