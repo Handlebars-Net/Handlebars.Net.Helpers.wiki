@@ -7,7 +7,7 @@ These block helpers use [System.Linq.Dynamic.Core](https://github.com/zzzproject
 
 
 ---
-## Expression V1
+## Expression_V1
 |||
 |-|-|
 |**Summary**|Execute an expression|
@@ -29,7 +29,7 @@ N/A
 3
 ```
 
-## Expression V2
+## Expression_V2
 |||
 |-|-|
 |**Summary**| Execute an dynamic expression on an object |
