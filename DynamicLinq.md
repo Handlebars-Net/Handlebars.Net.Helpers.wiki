@@ -42,16 +42,16 @@ N/A
 ### Example
 **Context**
 ``` json
-var record = {
-  "
+{
+    "modifyDate": "2012-04-23T18:25:43.511Z"
 }
 ```
 
 **Usage**
 ``` handlebars
-{{#Expression '1 + 2'}}
+{{#Expression modifyDate 'AddYears(1)'}}
 ```
 **Returns**
 ```
-3
+2013-04-23T18:25:43.511Z
 ```
