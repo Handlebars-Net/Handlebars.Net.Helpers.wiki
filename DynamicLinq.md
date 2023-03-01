@@ -5,7 +5,9 @@ These block helpers use [System.Linq.Dynamic.Core](https://github.com/zzzproject
 * [Linq / DynamicLinq.Expression v2](#expression-v2)
 * All
 * . . .
-* [FirstOrDefault](#firstordefault)
+* [DynamicLinq.FirstOrDefault](#firstordefault)
+* ...
+* [DynamicLinq.Where](#where)
 
 
 ---
@@ -24,7 +26,7 @@ N/A
 
 **Usage**
 ``` handlebars
-{{#Expression '1 + 2'}}
+{{Expression '1 + 2'}}
 ```
 **Returns**
 ```
@@ -51,7 +53,7 @@ N/A
 
 **Usage**
 ``` handlebars
-{{#Expression modifyDate 'AddYears(1)'}}
+{{Expression modifyDate 'AddYears(1)'}}
 ```
 **Returns**
 ```
@@ -65,7 +67,7 @@ N/A
 |||
 |**Parameters**||
 |_object_| The source object |
-|_expression_| The dynamic expression (optional) |
+|_expression_| The dynamic linq predicate (optional) |
 
 ### Example
 **Context**
@@ -81,7 +83,37 @@ N/A
 
 **Usage**
 ``` handlebars
-{{#FirstOrDefault data 'Contains("e")'}}
+{{DynamicLinq.FirstOrDefault data 'Contains("e")'}}
+```
+**Returns**
+```
+"stef"
+```
+
+## Where
+|||
+|-|-|
+|**Returns**| Filters a sequence of values based on a predicate. |
+|||
+|**Parameters**||
+|_object_| The source object |
+|_expression_| The dynamic linq predicate (optional) |
+
+### Example
+**Context**
+``` json
+{
+  "data": [
+    "stef",
+    "test",
+    "other"
+  ]
+}
+```
+
+**Usage**
+``` handlebars
+{{DynamicLinq.Where data 'Contains("e")'}}
 ```
 **Returns**
 ```
