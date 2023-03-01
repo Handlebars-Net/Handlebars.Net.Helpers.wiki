@@ -11,5 +11,7 @@
   * [[Regex]]
   * [[String]]
   * [[Url]]
+* Additional Helpers
+  * [[DynamicLinq]]
 * Development
   * [[Myget]]
