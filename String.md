@@ -2,8 +2,8 @@
 These helpers provide some ability to do string manipulation.
 
 * [String.Append / String.Concat](#append)
-* [String.Base64Decode](#base64decode)
-* [String.Base64Encode](#base64encode)
+* [String.Base64Decode](#stringbase64decode)
+* [String.Base64Encode](#stringbase64encode)
 * String.Camelcase
 * String.Capitalize
 * String.Contains
