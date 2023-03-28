@@ -520,6 +520,7 @@ GNIHTEMOS
 <strong>result:</strong>
 ore
 orem
+```
 
 ---
 ## Titlecase
