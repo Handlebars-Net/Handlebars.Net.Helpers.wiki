@@ -27,6 +27,7 @@ These helpers provide some ability to do string manipulation.
 * [String.Reverse](#reverse)
 * [String.Split](#split)
 * String.StartsWith
+* [String.SubString](#substring)
 * [String.Titlecase](#titlecase)
 * [String.Trim](#trim)
 * [String.TrimLeft](#trimleft)
@@ -487,6 +488,38 @@ GNIHTEMOS
 1:1:b
 2:2:c
 ```
+
+---
+## Substring
+|||
+|-|-|
+|**Summary**|Retrieves a substring from the original string|
+|**Returns**|Substring portion|
+|**Remarks**|Behavior of parameters follows [String.Substring()](https://learn.microsoft.com/en-us/dotnet/api/system.string.substring) behavior|
+|||
+|**Parameters**||
+|_str_|Base string|
+|_start_|Start position of the substring|
+|_length_|Length of the string (optional)|
+
+### Example
+**Context**
+``` json
+{
+    "value": "Lorem ipsum dolor sit amet"
+}
+```
+**Usage**
+``` handlebars
+<strong>result:</strong>
+{{String.Substring value 1 3}}
+{{String.Substring "Lorem" 1 }}
+```
+**Returns**
+``` html
+<strong>result:</strong>
+ore
+orem
 
 ---
 ## Titlecase
