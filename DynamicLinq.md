@@ -55,6 +55,13 @@ N/A
 ``` handlebars
 {{Expression modifyDate 'AddYears(1)'}}
 ```
+
+or
+
+``` handlebars
+{{Linq modifyDate 'AddYears(1)'}}
+```
+
 **Returns**
 ```
 2013-04-23T18:25:43.511Z
