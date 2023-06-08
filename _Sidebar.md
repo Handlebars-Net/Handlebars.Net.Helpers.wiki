@@ -5,6 +5,7 @@
 * Helpers
   * [[Boolean]]
   * [[Constants]]
+  * [[DateTime]]
   * [[Enumerable]]
   * [[Environment]]
   * [[Math]]
