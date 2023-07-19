@@ -12,3 +12,4 @@
 * Additional Helpers
   * [[Humanizer]]
   * [[DynamicLinq]] 
+  * [[XPath]] 
