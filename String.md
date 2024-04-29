@@ -8,7 +8,7 @@ These helpers provide some ability to do string manipulation.
 * String.Capitalize
 * String.Contains
 * [String.Ellipsis](#ellipsis)
-* String.Equals
+* String.Equal
 * String.IsString
 * String.IsNullOrEmpty
 * String.IsNullOrWhiteSpace
