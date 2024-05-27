@@ -12,5 +12,5 @@
 * Additional Helpers
   * [[DynamicLinq]] 
   * [[Humanizer]]
-  * [[JsonPath]]
+  * [[Json]]
   * [[XPath]] 
