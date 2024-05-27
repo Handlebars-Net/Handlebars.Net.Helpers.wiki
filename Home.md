@@ -10,6 +10,7 @@
   * [[String]]
   * [[Url]]
 * Additional Helpers
-  * [[Humanizer]]
   * [[DynamicLinq]] 
+  * [[Humanizer]]
+  * [[JsonPath]]
   * [[XPath]] 
