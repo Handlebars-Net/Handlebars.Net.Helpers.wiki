@@ -5,4 +5,6 @@
 * [SelectToken](#SelectToken)
 * [SelectTokens](#SelectTokens)
 
-Details, see https://www.newtonsoft.com/json/help/html/QueryJsonSelectTokenJsonPath.htm
+## :book: References
+- https://github.com/WireMock-Net/WireMock.Net/wiki/Response-Templating#jsonpath
+- https://www.newtonsoft.com/json/help/html/QueryJsonSelectTokenJsonPath.htm
