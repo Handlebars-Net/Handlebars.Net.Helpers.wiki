@@ -19,6 +19,7 @@
   * [[Random]]
   * [[Xeger]]
   * [[XPath]]
+  * [[Xslt]]
 
 
 * Development
