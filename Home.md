@@ -13,4 +13,5 @@
   * [[DynamicLinq]] 
   * [[Humanizer]]
   * [[Json]]
-  * [[XPath]] 
+  * [[XPath]]
+  * [[Xslt]]
