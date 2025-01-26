@@ -9,6 +9,29 @@ These block helpers use [System.Linq.Dynamic.Core](https://github.com/zzzproject
 * ...
 * [DynamicLinq.Where](#where)
 
+## :exclamation: Breaking changes
+
+### 2.5.0
+A breaking change is introduced which is related to System.Linq.Dynamic.Core DynamicLinq ([CVE](https://github.com/zzzprojects/System.Linq.Dynamic.Core/issues/867)).
+
+The NuGet Handlebars.Net.Helpers.DynamicLinq will not be loaded automatically anymore.
+You need to allow this via the configuration.
+In addition, an extra configuration setting is added to allow the use of `ToString` and `Equals` on an `object`.
+
+Example:
+``` c#
+var handlebarsContext = HandlebarsDotNet.Handlebars.Create();
+HandlebarsHelpers.Register(handlebarsContext, o =>
+{
+    o.DynamicLinqHelperOptions = new HandlebarsDynamicLinqHelperOptions
+    {
+        Allow = true,
+        AllowEqualsAndToStringMethodsOnObject = true
+    };
+});
+```
+
+
 
 ---
 ## Expression V1
