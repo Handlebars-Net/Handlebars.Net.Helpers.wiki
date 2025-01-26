@@ -2,6 +2,7 @@
 These block helpers allow for some simple selecting, querying, filtering on arrays, lists and collections.
 
 * Enumerable.Average
+* Enumerable.Count
 * [Enumerable.Distinct](#distinct)
 * Enumerable.IsEmpty
 * [Enumerable.IsFirst](#isfirst)
