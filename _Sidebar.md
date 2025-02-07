@@ -9,6 +9,7 @@
   * [[Enumerable]]
   * [[Environment]]
   * [[Math]]
+  * [[Object]]
   * [[Regex]]
   * [[String]]
   * [[Url]]
